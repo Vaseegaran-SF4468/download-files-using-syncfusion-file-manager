@@ -48,28 +48,23 @@ Ensure the following requirements are met before running this project:
 6. Run the application using `Ctrl+F5`.
 
 **Visual Studio Code**
- 
-1. Clone the repository.
-2. Open the repository folder in Visual Studio Code.
-3. Navigate to the project directory.
- 
-```bash
-cd Azure_fileManager
-```
- 
-4. Restore dependencies.
- 
+
+1. Open the cloned repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Ensure you are in the repository root directory, where the `BlazorApp1.csproj` file is located.
+4. Restore project dependencies:
+
 ```bash
 dotnet restore
 ```
- 
-5. Run the application.
- 
+
+5. Run the application:
+
 ```bash
 dotnet run
 ```
- 
-6. Open the application URL displayed in the terminal.
+
+6. Open the URL displayed in the terminal after the application starts.
 
 ## Usage
 
